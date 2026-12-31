@@ -1,0 +1,15 @@
+D:\Shiftly\Shiftly.Application\bin\Debug\net10.0\Shiftly.Application.deps.json
+D:\Shiftly\Shiftly.Application\bin\Debug\net10.0\Shiftly.Application.dll
+D:\Shiftly\Shiftly.Application\bin\Debug\net10.0\Shiftly.Application.pdb
+D:\Shiftly\Shiftly.Application\bin\Debug\net10.0\Shiftly.Domain.dll
+D:\Shiftly\Shiftly.Application\bin\Debug\net10.0\Shiftly.Domain.pdb
+D:\Shiftly\Shiftly.Application\obj\Debug\net10.0\Shiftly.Application.csproj.AssemblyReference.cache
+D:\Shiftly\Shiftly.Application\obj\Debug\net10.0\Shiftly.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Shiftly\Shiftly.Application\obj\Debug\net10.0\Shiftly.Application.AssemblyInfoInputs.cache
+D:\Shiftly\Shiftly.Application\obj\Debug\net10.0\Shiftly.Application.AssemblyInfo.cs
+D:\Shiftly\Shiftly.Application\obj\Debug\net10.0\Shiftly.Application.csproj.CoreCompileInputs.cache
+D:\Shiftly\Shiftly.Application\obj\Debug\net10.0\Shiftly..B16F3DF6.Up2Date
+D:\Shiftly\Shiftly.Application\obj\Debug\net10.0\Shiftly.Application.dll
+D:\Shiftly\Shiftly.Application\obj\Debug\net10.0\refint\Shiftly.Application.dll
+D:\Shiftly\Shiftly.Application\obj\Debug\net10.0\Shiftly.Application.pdb
+D:\Shiftly\Shiftly.Application\obj\Debug\net10.0\ref\Shiftly.Application.dll

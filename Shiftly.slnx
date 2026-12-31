@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Shiftly.Api/Shiftly.Api.csproj" />
+  <Project Path="Shiftly.Application/Shiftly.Application.csproj" />
+  <Project Path="Shiftly.Domain/Shiftly.Domain.csproj" />
+  <Project Path="Shiftly.Infrastructure/Shiftly.Infrastructure.csproj" />
+</Solution>
