@@ -171,10 +171,6 @@ namespace Shiftly.Infrastructure.Data.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("Email")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
                     b.Property<string>("UserId")
                         .IsRequired()
                         .HasColumnType("nvarchar(450)");
@@ -185,6 +181,42 @@ namespace Shiftly.Infrastructure.Data.Migrations
                         .IsUnique();
 
                     b.ToTable("Businesses");
+                });
+
+            modelBuilder.Entity("Shiftly.Domain.Entities.Freelancer", b =>
+                {
+                    b.Property<int>("FreelancerId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("FreelancerId"));
+
+                    b.Property<string>("Address")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Cpf")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("FirstName")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("LastName")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("FreelancerId");
+
+                    b.HasIndex("UserId")
+                        .IsUnique();
+
+                    b.ToTable("Freelancers");
                 });
 
             modelBuilder.Entity("Shiftly.Infrastructure.Identity.ApplicationUser", b =>
@@ -308,6 +340,15 @@ namespace Shiftly.Infrastructure.Data.Migrations
                     b.HasOne("Shiftly.Infrastructure.Identity.ApplicationUser", null)
                         .WithOne()
                         .HasForeignKey("Shiftly.Domain.Entities.Business", "UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("Shiftly.Domain.Entities.Freelancer", b =>
+                {
+                    b.HasOne("Shiftly.Infrastructure.Identity.ApplicationUser", null)
+                        .WithOne()
+                        .HasForeignKey("Shiftly.Domain.Entities.Freelancer", "UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
                 });
